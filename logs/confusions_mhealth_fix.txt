@@ -1,0 +1,4 @@
+﻿cnn mhealth diag [1.0, 0.4, 0.636, 0.995] top confusions: [('SITTING', 'STANDING', 0.5), ('STANDING', 'SITTING', 0.364), ('SITTING', 'STAIRS', 0.1)]
+  summed cm: [[390, 0, 0, 0], [0, 156, 195, 39], [0, 142, 248, 0], [0, 2, 0, 370]]
+lstm mhealth diag [0.99, 0.1, 0.792, 0.941] top confusions: [('SITTING', 'STANDING', 0.8), ('STANDING', 'SITTING', 0.205), ('SITTING', 'STAIRS', 0.1)]
+  summed cm: [[386, 0, 0, 4], [0, 39, 312, 39], [0, 80, 309, 1], [5, 12, 5, 350]]

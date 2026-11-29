@@ -1,23 +1,12 @@
 # Python
 __pycache__/
-*.py[cod]
-*.pyo
+*.pyc
 
-# Virtual environments
+# Virtual environment
 .venv/
-venv/
-env/
 
-# Jupyter
-.ipynb_checkpoints/
-
-# ML / datasets
-data/
-*.csv
-*.tsv
-*.txt
-*.zip
-*.7z
-*.rar
-*.tar
-*.gz
+# Datasets (not included; see README "Data"). Anchored to the repo root so that
+# archive/phase1/data/ (tracked Phase 1 files) is not affected.
+/datasets/
+/data/raw/
+/data/processed/

@@ -1,0 +1,114 @@
+{
+  "model": "cnn",
+  "seed": 3,
+  "accuracy": 0.9706078824315297,
+  "macro_f1": 0.9687389770723105,
+  "weighted_f1": 0.970514456308266,
+  "best_val_macro_f1": 0.9640801631668909,
+  "best_epoch": 16,
+  "epochs_run": 24,
+  "class_names": [
+    "WALKING",
+    "SITTING",
+    "STANDING",
+    "STAIRS"
+  ],
+  "per_class": {
+    "WALKING": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 280
+    },
+    "SITTING": {
+      "precision": 0.9710610932475884,
+      "recall": 0.8961424332344213,
+      "f1": 0.9320987654320988,
+      "support": 337
+    },
+    "STANDING": {
+      "precision": 0.9120603015075377,
+      "recall": 0.9758064516129032,
+      "f1": 0.9428571428571428,
+      "support": 372
+    },
+    "STAIRS": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 508
+    }
+  },
+  "confusion_matrix": [
+    [
+      280,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      302,
+      35,
+      0
+    ],
+    [
+      0,
+      9,
+      363,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      508
+    ]
+  ],
+  "subjects": {
+    "train": [
+      "uci_hapt_01",
+      "uci_hapt_02",
+      "uci_hapt_03",
+      "uci_hapt_05",
+      "uci_hapt_06",
+      "uci_hapt_07",
+      "uci_hapt_08",
+      "uci_hapt_09",
+      "uci_hapt_10",
+      "uci_hapt_11",
+      "uci_hapt_12",
+      "uci_hapt_14",
+      "uci_hapt_15",
+      "uci_hapt_16",
+      "uci_hapt_17",
+      "uci_hapt_20",
+      "uci_hapt_22",
+      "uci_hapt_23",
+      "uci_hapt_25",
+      "uci_hapt_26",
+      "uci_hapt_30"
+    ],
+    "val": [
+      "uci_hapt_18",
+      "uci_hapt_19",
+      "uci_hapt_29"
+    ],
+    "test": [
+      "uci_hapt_04",
+      "uci_hapt_13",
+      "uci_hapt_21",
+      "uci_hapt_24",
+      "uci_hapt_27",
+      "uci_hapt_28"
+    ]
+  },
+  "n_windows": {
+    "train": 4856,
+    "val": 723,
+    "test": 1497
+  },
+  "device": "cuda",
+  "run_time_s": 5.306109428405762,
+  "dataset": "uci_hapt"
+}

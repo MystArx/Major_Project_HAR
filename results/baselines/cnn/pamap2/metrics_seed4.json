@@ -1,0 +1,92 @@
+{
+  "model": "cnn",
+  "seed": 4,
+  "accuracy": 0.7055516514406184,
+  "macro_f1": 0.6235854521020423,
+  "weighted_f1": 0.6483905188846799,
+  "best_val_macro_f1": 0.6799091656719747,
+  "best_epoch": 1,
+  "epochs_run": 9,
+  "class_names": [
+    "WALKING",
+    "SITTING",
+    "STANDING",
+    "STAIRS"
+  ],
+  "per_class": {
+    "WALKING": {
+      "precision": 0.9685230024213075,
+      "recall": 0.9828009828009828,
+      "f1": 0.975609756097561,
+      "support": 407
+    },
+    "SITTING": {
+      "precision": 0.20512820512820512,
+      "recall": 0.02373887240356083,
+      "f1": 0.0425531914893617,
+      "support": 337
+    },
+    "STANDING": {
+      "precision": 0.44607843137254904,
+      "recall": 0.8980263157894737,
+      "f1": 0.5960698689956332,
+      "support": 304
+    },
+    "STAIRS": {
+      "precision": 0.8997214484679665,
+      "recall": 0.8613333333333333,
+      "f1": 0.8801089918256131,
+      "support": 375
+    }
+  },
+  "confusion_matrix": [
+    [
+      400,
+      0,
+      7,
+      0
+    ],
+    [
+      0,
+      8,
+      293,
+      36
+    ],
+    [
+      0,
+      31,
+      273,
+      0
+    ],
+    [
+      13,
+      0,
+      39,
+      323
+    ]
+  ],
+  "subjects": {
+    "train": [
+      "pamap2_104",
+      "pamap2_105",
+      "pamap2_106",
+      "pamap2_107",
+      "pamap2_108"
+    ],
+    "val": [
+      "pamap2_101"
+    ],
+    "test": [
+      "pamap2_102",
+      "pamap2_103"
+    ]
+  },
+  "n_windows": {
+    "train": 3418,
+    "val": 644,
+    "test": 1423
+  },
+  "device": "cuda",
+  "run_time_s": 1.3450231552124023,
+  "dataset": "pamap2"
+}

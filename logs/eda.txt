@@ -1,0 +1,5 @@
+﻿          dataset  subjects  total_windows  core4_windows  WALKING  SITTING  STANDING  STAIRS  LYING  min_windows_per_subject  median_windows_per_subject  max_windows_per_subject
+UCI-HAR (updated)        30           8722           7076     1439     1515      1662    2460   1646                      237                       288.5                      349
+       WISDM 2019        51          23970          23970     6022     6024      6022    5902      0                      354                       472.0                      476
+           PAMAP2         8           6757           5485     1579     1221      1253    1432   1272                      796                       828.0                      897
+          MHEALTH        10           1940           1550      390      390       390     380    390                      186                       195.0                      195

@@ -1,0 +1,114 @@
+{
+  "model": "lstm",
+  "seed": 2,
+  "accuracy": 0.889958734525447,
+  "macro_f1": 0.881127744806542,
+  "weighted_f1": 0.8909597022420099,
+  "best_val_macro_f1": 0.9538937191142782,
+  "best_epoch": 11,
+  "epochs_run": 19,
+  "class_names": [
+    "WALKING",
+    "SITTING",
+    "STANDING",
+    "STAIRS"
+  ],
+  "per_class": {
+    "WALKING": {
+      "precision": 0.9747292418772563,
+      "recall": 0.9310344827586207,
+      "f1": 0.9523809523809523,
+      "support": 290
+    },
+    "SITTING": {
+      "precision": 0.7204301075268817,
+      "recall": 0.8729641693811075,
+      "f1": 0.7893961708394698,
+      "support": 307
+    },
+    "STANDING": {
+      "precision": 0.8485804416403786,
+      "recall": 0.736986301369863,
+      "f1": 0.7888563049853372,
+      "support": 365
+    },
+    "STAIRS": {
+      "precision": 0.9979508196721312,
+      "recall": 0.9898373983739838,
+      "f1": 0.9938775510204082,
+      "support": 492
+    }
+  },
+  "confusion_matrix": [
+    [
+      270,
+      10,
+      9,
+      1
+    ],
+    [
+      1,
+      268,
+      38,
+      0
+    ],
+    [
+      2,
+      94,
+      269,
+      0
+    ],
+    [
+      4,
+      0,
+      1,
+      487
+    ]
+  ],
+  "subjects": {
+    "train": [
+      "uci_hapt_01",
+      "uci_hapt_02",
+      "uci_hapt_03",
+      "uci_hapt_04",
+      "uci_hapt_05",
+      "uci_hapt_06",
+      "uci_hapt_07",
+      "uci_hapt_09",
+      "uci_hapt_10",
+      "uci_hapt_11",
+      "uci_hapt_12",
+      "uci_hapt_14",
+      "uci_hapt_18",
+      "uci_hapt_20",
+      "uci_hapt_21",
+      "uci_hapt_22",
+      "uci_hapt_24",
+      "uci_hapt_26",
+      "uci_hapt_28",
+      "uci_hapt_29",
+      "uci_hapt_30"
+    ],
+    "val": [
+      "uci_hapt_15",
+      "uci_hapt_19",
+      "uci_hapt_23"
+    ],
+    "test": [
+      "uci_hapt_08",
+      "uci_hapt_13",
+      "uci_hapt_16",
+      "uci_hapt_17",
+      "uci_hapt_25",
+      "uci_hapt_27"
+    ]
+  },
+  "n_windows": {
+    "train": 4915,
+    "val": 707,
+    "test": 1454
+  },
+  "device": "cuda",
+  "run_time_s": 6.4944798946380615,
+  "dataset": "uci_hapt"
+}

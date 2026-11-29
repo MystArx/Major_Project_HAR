@@ -1,0 +1,7 @@
+﻿MHEALTH left ankle, raw 50 Hz samples, mean vector magnitude per activity
+activity   n_samples  cols 8-10 (as given)   cols 11-13 x pi/180
+STANDING       30720                0.9921                0.0170
+SITTING        30720                1.0061                0.0134
+LYING          30720                0.9098                0.0133
+WALKING        30720                0.9888                1.4822
+STAIRS         30720                1.0400                0.7117

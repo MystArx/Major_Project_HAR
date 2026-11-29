@@ -1,0 +1,94 @@
+{
+  "model": "lstm",
+  "seed": 0,
+  "accuracy": 0.7293729372937293,
+  "macro_f1": 0.6561794535058163,
+  "weighted_f1": 0.6461806524595827,
+  "best_val_macro_f1": 0.6666666666666666,
+  "best_epoch": 9,
+  "epochs_run": 17,
+  "class_names": [
+    "WALKING",
+    "SITTING",
+    "STANDING",
+    "STAIRS"
+  ],
+  "per_class": {
+    "WALKING": {
+      "precision": 1.0,
+      "recall": 0.9487179487179487,
+      "f1": 0.9736842105263158,
+      "support": 78
+    },
+    "SITTING": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 78
+    },
+    "STANDING": {
+      "precision": 0.49056603773584906,
+      "recall": 1.0,
+      "f1": 0.6582278481012658,
+      "support": 78
+    },
+    "STAIRS": {
+      "precision": 0.9857142857142858,
+      "recall": 1.0,
+      "f1": 0.9928057553956835,
+      "support": 69
+    }
+  },
+  "confusion_matrix": [
+    [
+      74,
+      0,
+      3,
+      1
+    ],
+    [
+      0,
+      0,
+      78,
+      0
+    ],
+    [
+      0,
+      0,
+      78,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      69
+    ]
+  ],
+  "subjects": {
+    "train": [
+      "mhealth_01",
+      "mhealth_02",
+      "mhealth_04",
+      "mhealth_06",
+      "mhealth_08",
+      "mhealth_09",
+      "mhealth_10"
+    ],
+    "val": [
+      "mhealth_03"
+    ],
+    "test": [
+      "mhealth_05",
+      "mhealth_07"
+    ]
+  },
+  "n_windows": {
+    "train": 1091,
+    "val": 156,
+    "test": 303
+  },
+  "device": "cuda",
+  "run_time_s": 1.3574857711791992,
+  "dataset": "mhealth"
+}

@@ -1,0 +1,34 @@
+﻿device=cuda torch=2.6.0+cu124 cuda=12.4
+== cnn / mhealth / seed 0
+   acc=0.8647 macroF1=0.8602 best_epoch=1 epochs=9 test_subjects=['mhealth_05', 'mhealth_07'] time=3.8s
+== cnn / mhealth / seed 1
+   acc=0.8750 macroF1=0.8667 best_epoch=2 epochs=10 test_subjects=['mhealth_05', 'mhealth_09'] time=0.7s
+== cnn / mhealth / seed 2
+   acc=0.7500 macroF1=0.7500 best_epoch=2 epochs=10 test_subjects=['mhealth_01', 'mhealth_03'] time=0.7s
+== cnn / mhealth / seed 3
+   acc=0.6601 macroF1=0.6612 best_epoch=8 epochs=16 test_subjects=['mhealth_07', 'mhealth_10'] time=1.1s
+== cnn / mhealth / seed 4
+   acc=0.6250 macroF1=0.5750 best_epoch=2 epochs=10 test_subjects=['mhealth_01', 'mhealth_02'] time=0.7s
+== lstm / mhealth / seed 0
+   acc=0.7096 macroF1=0.6382 best_epoch=9 epochs=17 test_subjects=['mhealth_05', 'mhealth_07'] time=1.6s
+== lstm / mhealth / seed 1
+   acc=0.6987 macroF1=0.6303 best_epoch=3 epochs=11 test_subjects=['mhealth_05', 'mhealth_09'] time=0.9s
+== lstm / mhealth / seed 2
+   acc=0.7404 macroF1=0.7395 best_epoch=20 epochs=28 test_subjects=['mhealth_01', 'mhealth_03'] time=2.2s
+== lstm / mhealth / seed 3
+   acc=0.7426 macroF1=0.6667 best_epoch=4 epochs=12 test_subjects=['mhealth_07', 'mhealth_10'] time=1.0s
+== lstm / mhealth / seed 4
+   acc=0.6250 macroF1=0.5750 best_epoch=11 epochs=19 test_subjects=['mhealth_01', 'mhealth_02'] time=1.5s
+ model           dataset  n_seeds  acc_mean  acc_std  macro_f1_mean  macro_f1_std  f1_WALKING  f1_SITTING  f1_STANDING  f1_STAIRS
+1D-CNN UCI-HAR (updated)        5    0.9434   0.0234         0.9363        0.0280      0.9982      0.8705       0.8779     0.9987
+1D-CNN        WISDM 2019        5    0.8046   0.0359         0.7995        0.0431      0.7509      0.8242       0.8207     0.8024
+1D-CNN            PAMAP2        5    0.7151   0.0489         0.6859        0.0510      0.9083      0.3952       0.5969     0.8431
+1D-CNN           MHEALTH        5    0.7550   0.1023         0.7426        0.1131      1.0000      0.4506       0.5627     0.9571
+  LSTM UCI-HAR (updated)        5    0.9097   0.0318         0.8986        0.0382      0.9713      0.8234       0.8078     0.9920
+  LSTM        WISDM 2019        5    0.7307   0.0517         0.7243        0.0538      0.6408      0.7752       0.7553     0.7258
+  LSTM            PAMAP2        5    0.6683   0.0374         0.6321        0.0405      0.9257      0.2968       0.4686     0.8374
+  LSTM           MHEALTH        5    0.7032   0.0427         0.6499        0.0537      0.9885      0.0987       0.5913     0.9212
+TOTAL TIME: 15.7 s
+rows now 8 rows before 8
+non-MHEALTH rows identical (exact): True 6
+non-MHEALTH result files modified in last hour: 0
