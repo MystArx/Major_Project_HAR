@@ -1,0 +1,114 @@
+{
+  "model": "cnn",
+  "seed": 1,
+  "accuracy": 0.93202416918429,
+  "macro_f1": 0.9242246383824482,
+  "weighted_f1": 0.9320088375881468,
+  "best_val_macro_f1": 0.8990099810077989,
+  "best_epoch": 1,
+  "epochs_run": 9,
+  "class_names": [
+    "WALKING",
+    "SITTING",
+    "STANDING",
+    "STAIRS"
+  ],
+  "per_class": {
+    "WALKING": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 272
+    },
+    "SITTING": {
+      "precision": 0.8315412186379928,
+      "recall": 0.8467153284671532,
+      "f1": 0.8390596745027125,
+      "support": 274
+    },
+    "STANDING": {
+      "precision": 0.8670886075949367,
+      "recall": 0.8509316770186336,
+      "f1": 0.8589341692789969,
+      "support": 322
+    },
+    "STAIRS": {
+      "precision": 0.9978118161925602,
+      "recall": 1.0,
+      "f1": 0.9989047097480832,
+      "support": 456
+    }
+  },
+  "confusion_matrix": [
+    [
+      272,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      232,
+      42,
+      0
+    ],
+    [
+      0,
+      47,
+      274,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      456
+    ]
+  ],
+  "subjects": {
+    "train": [
+      "uci_hapt_01",
+      "uci_hapt_03",
+      "uci_hapt_05",
+      "uci_hapt_06",
+      "uci_hapt_07",
+      "uci_hapt_09",
+      "uci_hapt_10",
+      "uci_hapt_11",
+      "uci_hapt_13",
+      "uci_hapt_14",
+      "uci_hapt_15",
+      "uci_hapt_18",
+      "uci_hapt_19",
+      "uci_hapt_20",
+      "uci_hapt_21",
+      "uci_hapt_23",
+      "uci_hapt_24",
+      "uci_hapt_25",
+      "uci_hapt_27",
+      "uci_hapt_28",
+      "uci_hapt_30"
+    ],
+    "val": [
+      "uci_hapt_12",
+      "uci_hapt_16",
+      "uci_hapt_26"
+    ],
+    "test": [
+      "uci_hapt_02",
+      "uci_hapt_04",
+      "uci_hapt_08",
+      "uci_hapt_17",
+      "uci_hapt_22",
+      "uci_hapt_29"
+    ]
+  },
+  "n_windows": {
+    "train": 5017,
+    "val": 735,
+    "test": 1324
+  },
+  "device": "cuda",
+  "run_time_s": 2.181657075881958,
+  "dataset": "uci_hapt"
+}

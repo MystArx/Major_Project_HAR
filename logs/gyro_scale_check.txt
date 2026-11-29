@@ -1,0 +1,10 @@
+﻿uci_hapt WALKING: mean|gyro|=0.707 p99=1.942; STAIRS: mean|gyro|=0.817 p99=2.413; SITTING: mean|gyro|=0.033 p99=0.313; STANDING: mean|gyro|=0.059 p99=0.517; LYING: mean|gyro|=0.040 p99=0.402
+wisdm2019 WALKING: mean|gyro|=1.800 p99=5.875; STAIRS: mean|gyro|=1.568 p99=4.948; SITTING: mean|gyro|=0.081 p99=1.095; STANDING: mean|gyro|=0.118 p99=1.151
+pamap2 WALKING: mean|gyro|=2.935 p99=7.734; STAIRS: mean|gyro|=2.301 p99=7.217; SITTING: mean|gyro|=0.080 p99=1.156; STANDING: mean|gyro|=0.105 p99=1.388; LYING: mean|gyro|=0.075 p99=1.478
+mhealth WALKING: mean|gyro|=0.987 p99=1.148; STAIRS: mean|gyro|=1.037 p99=2.747; SITTING: mean|gyro|=1.006 p99=1.206; STANDING: mean|gyro|=0.992 p99=1.060; LYING: mean|gyro|=0.910 p99=1.268
+
+## after MHEALTH fix
+uci_hapt WALKING: mean|gyro|=0.707 p99=1.942; STAIRS: mean|gyro|=0.817 p99=2.413; SITTING: mean|gyro|=0.033 p99=0.313; STANDING: mean|gyro|=0.059 p99=0.517; LYING: mean|gyro|=0.040 p99=0.402
+wisdm2019 WALKING: mean|gyro|=1.800 p99=5.875; STAIRS: mean|gyro|=1.568 p99=4.948; SITTING: mean|gyro|=0.081 p99=1.095; STANDING: mean|gyro|=0.118 p99=1.151
+pamap2 WALKING: mean|gyro|=2.935 p99=7.734; STAIRS: mean|gyro|=2.301 p99=7.217; SITTING: mean|gyro|=0.080 p99=1.156; STANDING: mean|gyro|=0.105 p99=1.388; LYING: mean|gyro|=0.075 p99=1.478
+mhealth WALKING: mean|gyro|=1.418 p99=3.798; STAIRS: mean|gyro|=0.698 p99=2.518; SITTING: mean|gyro|=0.013 p99=0.022; STANDING: mean|gyro|=0.017 p99=0.079; LYING: mean|gyro|=0.013 p99=0.024

@@ -1,0 +1,8 @@
+﻿uci_hapt: segments=856 subjects=30 X=(8722, 60, 6) dtype=float32 NaN=0
+  counts: {'WALKING': 1439, 'SITTING': 1515, 'STANDING': 1662, 'STAIRS': 2460, 'LYING': 1646}  total=8722
+wisdm2019: segments=203 subjects=51 X=(23970, 60, 6) dtype=float32 NaN=0
+  counts: {'WALKING': 6022, 'SITTING': 6024, 'STANDING': 6022, 'STAIRS': 5902, 'LYING': 0}  total=23970
+pamap2: segments=65 subjects=8 X=(6757, 60, 6) dtype=float32 NaN=0
+  counts: {'WALKING': 1579, 'SITTING': 1221, 'STANDING': 1253, 'STAIRS': 1432, 'LYING': 1272}  total=6757
+mhealth: segments=56 subjects=10 X=(1940, 60, 6) dtype=float32 NaN=0
+  counts: {'WALKING': 390, 'SITTING': 390, 'STANDING': 390, 'STAIRS': 380, 'LYING': 390}  total=1940

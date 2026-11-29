@@ -1,0 +1,12 @@
+﻿python 3.10.0
+torch 2.6.0+cu124 cuda 12.4 cudnn 90100 available True
+gpu NVIDIA GeForce RTX 3050 Laptop GPU
+numpy 2.2.6 scipy 1.15.3 sklearn 1.7.2 pandas 2.3.3 matplotlib 3.10.9
+1D-CNN | UCI-HAR (updated) | acc 0.943 +- 0.023 (ref 0.938, diff +0.005) | mF1 0.936 +- 0.028 (ref 0.930, diff +0.006)
+1D-CNN | WISDM 2019 | acc 0.805 +- 0.036 (ref 0.807, diff -0.002) | mF1 0.800 +- 0.043 (ref 0.805, diff -0.005)
+1D-CNN | PAMAP2 | acc 0.715 +- 0.049 (ref 0.716, diff -0.001) | mF1 0.686 +- 0.051 (ref 0.693, diff -0.007)
+1D-CNN | MHEALTH | acc 0.762 +- 0.126 (ref 0.773, diff -0.011) | mF1 0.739 +- 0.141 (ref 0.746, diff -0.007)
+LSTM | UCI-HAR (updated) | acc 0.910 +- 0.032 (ref 0.903, diff +0.007) | mF1 0.899 +- 0.038 (ref 0.893, diff +0.006)
+LSTM | WISDM 2019 | acc 0.731 +- 0.052 (ref 0.748, diff -0.017) | mF1 0.724 +- 0.054 (ref 0.741, diff -0.017)
+LSTM | PAMAP2 | acc 0.668 +- 0.037 (ref 0.656, diff +0.012) | mF1 0.632 +- 0.041 (ref 0.604, diff +0.028)
+LSTM | MHEALTH | acc 0.621 +- 0.131 (ref 0.642, diff -0.021) | mF1 0.565 +- 0.104 (ref 0.616, diff -0.051)

@@ -1,0 +1,21 @@
+﻿device=cuda torch=2.6.0+cu124
+recordings (label segments) found: 56; subjects: 10 ['mhealth_01', 'mhealth_02', 'mhealth_03', 'mhealth_04', 'mhealth_05', 'mhealth_06', 'mhealth_07', 'mhealth_08', 'mhealth_09', 'mhealth_10']
+window array shape: (1940, 60, 6)
+    epoch  1 loss 0.6279 val_macroF1 1.0000
+    epoch  2 loss 0.2732 val_macroF1 1.0000
+    epoch  3 loss 0.2010 val_macroF1 1.0000
+    epoch  4 loss 0.1603 val_macroF1 0.9936
+    epoch  5 loss 0.1440 val_macroF1 1.0000
+    epoch  6 loss 0.1001 val_macroF1 0.9936
+    epoch  7 loss 0.1071 val_macroF1 0.9936
+    epoch  8 loss 0.1033 val_macroF1 0.9936
+    epoch  9 loss 0.0901 val_macroF1 0.9936
+test subjects: ['mhealth_05', 'mhealth_07']
+accuracy: 0.8647
+macro-F1: 0.8602
+confusion matrix (rows true, cols pred; ['WALKING', 'SITTING', 'STANDING', 'STAIRS']):
+[[78  0  0  0]
+ [ 0 39 39  0]
+ [ 0  0 78  0]
+ [ 0  2  0 67]]
+run time: 14.2 s

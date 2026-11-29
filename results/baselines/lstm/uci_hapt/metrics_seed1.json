@@ -1,0 +1,114 @@
+{
+  "model": "lstm",
+  "seed": 1,
+  "accuracy": 0.8897280966767371,
+  "macro_f1": 0.8777720278379403,
+  "weighted_f1": 0.889188986633002,
+  "best_val_macro_f1": 0.89299423299782,
+  "best_epoch": 21,
+  "epochs_run": 29,
+  "class_names": [
+    "WALKING",
+    "SITTING",
+    "STANDING",
+    "STAIRS"
+  ],
+  "per_class": {
+    "WALKING": {
+      "precision": 0.9784172661870504,
+      "recall": 1.0,
+      "f1": 0.9890909090909091,
+      "support": 272
+    },
+    "SITTING": {
+      "precision": 0.695906432748538,
+      "recall": 0.8686131386861314,
+      "f1": 0.7727272727272727,
+      "support": 274
+    },
+    "STANDING": {
+      "precision": 0.857707509881423,
+      "recall": 0.6739130434782609,
+      "f1": 0.7547826086956522,
+      "support": 322
+    },
+    "STAIRS": {
+      "precision": 1.0,
+      "recall": 0.9890350877192983,
+      "f1": 0.9944873208379272,
+      "support": 456
+    }
+  },
+  "confusion_matrix": [
+    [
+      272,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      238,
+      36,
+      0
+    ],
+    [
+      1,
+      104,
+      217,
+      0
+    ],
+    [
+      5,
+      0,
+      0,
+      451
+    ]
+  ],
+  "subjects": {
+    "train": [
+      "uci_hapt_01",
+      "uci_hapt_03",
+      "uci_hapt_05",
+      "uci_hapt_06",
+      "uci_hapt_07",
+      "uci_hapt_09",
+      "uci_hapt_10",
+      "uci_hapt_11",
+      "uci_hapt_13",
+      "uci_hapt_14",
+      "uci_hapt_15",
+      "uci_hapt_18",
+      "uci_hapt_19",
+      "uci_hapt_20",
+      "uci_hapt_21",
+      "uci_hapt_23",
+      "uci_hapt_24",
+      "uci_hapt_25",
+      "uci_hapt_27",
+      "uci_hapt_28",
+      "uci_hapt_30"
+    ],
+    "val": [
+      "uci_hapt_12",
+      "uci_hapt_16",
+      "uci_hapt_26"
+    ],
+    "test": [
+      "uci_hapt_02",
+      "uci_hapt_04",
+      "uci_hapt_08",
+      "uci_hapt_17",
+      "uci_hapt_22",
+      "uci_hapt_29"
+    ]
+  },
+  "n_windows": {
+    "train": 5017,
+    "val": 735,
+    "test": 1324
+  },
+  "device": "cuda",
+  "run_time_s": 10.103320598602295,
+  "dataset": "uci_hapt"
+}

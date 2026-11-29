@@ -1,0 +1,2 @@
+﻿cnn: 144,324 parameters (expected 144,324) -> MATCH
+lstm: 202,244 parameters (expected 202,244) -> MATCH

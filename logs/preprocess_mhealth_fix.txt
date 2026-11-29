@@ -1,0 +1,15 @@
+﻿mhealth: segments=56 subjects=10 X=(1940, 60, 6) dtype=float32 NaN=0
+  counts: {'WALKING': 390, 'SITTING': 390, 'STANDING': 390, 'STAIRS': 380, 'LYING': 390}  total=1940
+shape (1940, 60, 6) NaN 0
+counts {'WALKING': 390, 'SITTING': 390, 'STANDING': 390, 'STAIRS': 380, 'LYING': 390}
+acc channels 0-2 identical to backup: True
+y identical: True subject identical: True native identical: True
+gyro channels 3-5 identical to backup: False
+
+> mhealth: subjects=10 segments=56 fs=[50.0] NaN=0 load_time=8.9s
+    STANDING mean |acc| = 9.857 m/s^2
+    STANDING per-channel mean: acc_x=0.881, acc_y=-9.693, acc_z=1.091, gyro_x=0.004, gyro_y=0.010, gyro_z=-0.007
+    mean |gyro| over all segments = 0.2018
+
+
+

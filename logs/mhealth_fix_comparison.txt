@@ -1,0 +1,4 @@
+﻿1D-CNN: before acc 0.762+-0.126 mF1 0.739+-0.141 | after acc 0.755+-0.102 mF1 0.743+-0.113 | change acc -0.007 mF1 +0.004
+   after vs CLAUDE.md ref: acc -0.018 mF1 -0.003; after vs FIX_MHEALTH ref (after) mF1 0.698 diff +0.045; before vs FIX_MHEALTH ref (before) mF1 0.746 diff -0.007
+LSTM: before acc 0.621+-0.131 mF1 0.565+-0.104 | after acc 0.703+-0.043 mF1 0.650+-0.054 | change acc +0.083 mF1 +0.085
+   after vs CLAUDE.md ref: acc +0.061 mF1 +0.034; after vs FIX_MHEALTH ref (after) mF1 0.692 diff -0.042; before vs FIX_MHEALTH ref (before) mF1 0.615 diff -0.050

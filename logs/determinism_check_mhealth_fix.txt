@@ -1,0 +1,3 @@
+﻿rerun cnn/mhealth/seed0 acc 0.8646864686468647 macroF1 0.8601890756302522 best_epoch 1
+saved             acc 0.8646864686468647 macroF1 0.8601890756302522 best_epoch 1
+identical: True

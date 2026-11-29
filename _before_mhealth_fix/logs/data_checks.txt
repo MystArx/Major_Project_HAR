@@ -1,0 +1,20 @@
+﻿uci_hapt: subjects=30 segments=856 fs=[50.0] NaN=0 load_time=3.1s
+  STANDING mean |acc| = 10.133 m/s^2
+  STANDING per-channel mean: acc_x=9.820, acc_y=-1.631, acc_z=-0.204, gyro_x=0.015, gyro_y=-0.004, gyro_z=0.001
+  mean |gyro| over all segments = 0.1949
+  subjects: ['uci_hapt_01', 'uci_hapt_02', 'uci_hapt_03', 'uci_hapt_04', 'uci_hapt_05', 'uci_hapt_06', 'uci_hapt_07', 'uci_hapt_08', 'uci_hapt_09', 'uci_hapt_10', 'uci_hapt_11', 'uci_hapt_12', 'uci_hapt_13', 'uci_hapt_14', 'uci_hapt_15', 'uci_hapt_16', 'uci_hapt_17', 'uci_hapt_18', 'uci_hapt_19', 'uci_hapt_20', 'uci_hapt_21', 'uci_hapt_22', 'uci_hapt_23', 'uci_hapt_24', 'uci_hapt_25', 'uci_hapt_26', 'uci_hapt_27', 'uci_hapt_28', 'uci_hapt_29', 'uci_hapt_30']
+wisdm2019: subjects=51 segments=203 fs=[20.0] NaN=0 load_time=42.5s
+  STANDING mean |acc| = 9.772 m/s^2
+  STANDING per-channel mean: acc_x=-0.572, acc_y=-1.593, acc_z=-0.687, gyro_x=-0.002, gyro_y=-0.002, gyro_z=-0.002
+  mean |gyro| over all segments = 0.4373
+  subjects: ['wisdm2019_1600', 'wisdm2019_1601', 'wisdm2019_1602', 'wisdm2019_1603', 'wisdm2019_1604', 'wisdm2019_1605', 'wisdm2019_1606', 'wisdm2019_1607', 'wisdm2019_1608', 'wisdm2019_1609', 'wisdm2019_1610', 'wisdm2019_1611', 'wisdm2019_1612', 'wisdm2019_1613', 'wisdm2019_1614', 'wisdm2019_1615', 'wisdm2019_1616', 'wisdm2019_1617', 'wisdm2019_1618', 'wisdm2019_1619', 'wisdm2019_1620', 'wisdm2019_1621', 'wisdm2019_1622', 'wisdm2019_1623', 'wisdm2019_1624', 'wisdm2019_1625', 'wisdm2019_1626', 'wisdm2019_1627', 'wisdm2019_1628', 'wisdm2019_1629', 'wisdm2019_1630', 'wisdm2019_1631', 'wisdm2019_1632', 'wisdm2019_1633', 'wisdm2019_1634', 'wisdm2019_1635', 'wisdm2019_1636', 'wisdm2019_1637', 'wisdm2019_1638', 'wisdm2019_1639', 'wisdm2019_1640', 'wisdm2019_1641', 'wisdm2019_1642', 'wisdm2019_1643', 'wisdm2019_1644', 'wisdm2019_1645', 'wisdm2019_1646', 'wisdm2019_1647', 'wisdm2019_1648', 'wisdm2019_1649', 'wisdm2019_1650']
+pamap2: subjects=8 segments=65 fs=[100.0] NaN=0 load_time=54.6s
+  STANDING mean |acc| = 9.957 m/s^2
+  STANDING per-channel mean: acc_x=9.382, acc_y=-0.817, acc_z=-2.087, gyro_x=0.004, gyro_y=-0.004, gyro_z=0.005
+  mean |gyro| over all segments = 0.5979
+  subjects: ['pamap2_101', 'pamap2_102', 'pamap2_103', 'pamap2_104', 'pamap2_105', 'pamap2_106', 'pamap2_107', 'pamap2_108']
+mhealth: subjects=10 segments=56 fs=[50.0] NaN=0 load_time=7.4s
+  STANDING mean |acc| = 9.857 m/s^2
+  STANDING per-channel mean: acc_x=0.881, acc_y=-9.693, acc_z=1.091, gyro_x=-0.082, gyro_y=-0.664, gyro_z=0.252
+  mean |gyro| over all segments = 0.5154
+  subjects: ['mhealth_01', 'mhealth_02', 'mhealth_03', 'mhealth_04', 'mhealth_05', 'mhealth_06', 'mhealth_07', 'mhealth_08', 'mhealth_09', 'mhealth_10']

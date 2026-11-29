@@ -1,0 +1,8 @@
+﻿cnn uci_hapt diag [0.996, 0.899, 0.859, 0.999] top confusions: [('STANDING', 'SITTING', 0.14), ('SITTING', 'STANDING', 0.101), ('WALKING', 'STAIRS', 0.002)]
+cnn wisdm2019 diag [0.675, 0.829, 0.824, 0.892] top confusions: [('WALKING', 'STAIRS', 0.318), ('STANDING', 'SITTING', 0.164), ('SITTING', 'STANDING', 0.162)]
+cnn pamap2 diag [0.863, 0.379, 0.659, 0.887] top confusions: [('SITTING', 'STANDING', 0.511), ('STANDING', 'SITTING', 0.328), ('WALKING', 'STAIRS', 0.116)]
+cnn mhealth diag [0.977, 0.5, 0.6, 0.984] top confusions: [('STANDING', 'SITTING', 0.4), ('SITTING', 'STANDING', 0.3), ('SITTING', 'STAIRS', 0.2)]
+lstm uci_hapt diag [0.967, 0.898, 0.752, 0.994] top confusions: [('STANDING', 'SITTING', 0.239), ('SITTING', 'STANDING', 0.097), ('WALKING', 'STAIRS', 0.017)]
+lstm wisdm2019 diag [0.573, 0.803, 0.745, 0.803] top confusions: [('WALKING', 'STAIRS', 0.379), ('STANDING', 'SITTING', 0.23), ('SITTING', 'STANDING', 0.183)]
+lstm pamap2 diag [0.956, 0.316, 0.539, 0.756] top confusions: [('SITTING', 'STANDING', 0.678), ('STANDING', 'SITTING', 0.456), ('STAIRS', 'WALKING', 0.129)]
+lstm mhealth diag [0.877, 0.003, 0.7, 0.911] top confusions: [('SITTING', 'STANDING', 0.8), ('STANDING', 'SITTING', 0.2), ('SITTING', 'STAIRS', 0.197)]
